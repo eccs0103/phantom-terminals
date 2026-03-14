@@ -1,0 +1,36 @@
+{
+	"name": "phantom-terminals",
+	"displayName": "Phantom terminals",
+	"description": "Spawn hidden terminals with a keystroke — the way AI agents do it.",
+	"version": "0.1.0",
+	"engines": {
+		"vscode": "^1.95.0"
+	},
+	"categories": [ "Other" ],
+	"publisher": "eccs0103",
+	"activationEvents": [ ],
+	"main": "./out/extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "phantom-terminals.spawnHiddenTerminal",
+				"title": "Spawn phantom terminal",
+				"category": "Phantom"
+			}
+		],
+		"keybindings": [
+			{
+				"command": "phantom-terminals.spawnHiddenTerminal",
+				"key": "ctrl+alt+`"
+			}
+		]
+	},
+	"scripts": {
+		"compile": "tsc -p ./",
+		"watch": "tsc --watch -p ./"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.95.0",
+		"typescript": "~5.8.3"
+	}
+}
